@@ -1,13 +1,13 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Command-line DRM removal for ebooks (DeDRM_tools, reimplemented in Rust)",
     "homepage": "https://github.com/kessriga/flamberge",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kessriga/flamberge/releases/download/v0.1.0/flamberge-v0.1.0-x86_64-pc-windows-msvc.zip",
-            "hash": "2521cccadf4387b517625cb565f9556f3f37a1da3307e4b0fa840bcc4e9329b5",
-            "extract_dir": "flamberge-v0.1.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/kessriga/flamberge/releases/download/v0.1.1/flamberge-v0.1.1-x86_64-pc-windows-msvc.zip",
+            "hash": "90431c5cac984113d90e5f5177c1cf681303e5a7ffd1eddbe6417ae6ef46fb5b",
+            "extract_dir": "flamberge-v0.1.1-x86_64-pc-windows-msvc"
         }
     },
     "bin": "flamberge.exe",
